@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Personal Portofolio Website Design</title>
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <header class="header">
+            <a href="#" class="logo">Portofolio</a>
+
+            <i class='bx bx-menu' id="menu-icon"></i>
+
+            <nav class="navbar">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portoflio">Portofolio</a>
+                <a href="#contact">Contact</a>
+                 
+            </nav>
+        </header>
+
+          <sector class="home" id="home">
+            <div class="home-content">
+                <h3>Hello, It's Me</h3>
+                <h1>Ianculescu Mircea</h1>
+                <h3>And I'm a <span>Frontend Developer</span></h3>
+                <p>I build modern, responsive and high-performance interfaces, using technologies like HTML, CSS, JavaScript, React and Tailwind. I am passionate about UI/UX, optimization and clean code. </p>
+                <div class="social-media">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                </div>
+                <a href="#" class="btn">Download CV</a>
+            </div>
+
+            <div class="home-img">
+                <img src="image/home.png" alt="">
+            </div>
+          </sector>
+
+       <section class="about" id="about">
+        <div class="about-img">
+            <img src="image/home.png" alt=""> 
+        </div>
+        <div class="about-content">
+            <h2 class="heading">About <span>Me</span></h2>
+            <h3>Frontend Developer</h3>
+            <p>Hello! I'm Ianculescu Mircea, a Frontend Developer passionate about technology, modern interfaces and quality digital experiences. I work with HTML, CSS, JavaScript, React and Tailwind to create responsive, fast and well-structured applications. I focus on clean design, performance and a smooth user experience. I'm always curious to learn new technologies and build projects that bring real value.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+       </section>
+
+       <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3>Web Develepment</h3>
+                <p>I build modern, fast and responsive websites using HTML, CSS, JavaScript and React. Whether it's a landing page, portfolio or web application, I offer optimized solutions with a clean design and a smooth user experience.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+            <div class="services-container">
+                <div class="services-box">
+                    <i class='bx bxs-paint'></i>
+                    <h3>Graphic Design</h3>
+                    <p>I transform ideas into clear and attractive visual concepts. I create simple and intuitive UIs, inspired by modern design principles and tailored to each project. I collaborate effectively with designers or use Figma to bring the interface to life in code.</p>
+                    <a href="#" class="btn">Read More</a>
+                </div>
+                <div class="services-container">
+                    <div class="services-box">
+                        <i class='bx bx-bar-chart-alt'></i>
+                        <h3>Digital Marketing</h3>
+                        <p>I integrate SEO, performance, and accessibility principles into website development so that projects not only look good, but also perform online. I can collaborate on optimizing pages for an effective digital presence.</p>
+                        <a href="#" class="btn">Read More</a>
+                    </div>
+        </div>
+       </section>
+
+       <section class="portoflio" id="portofolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+
+        <div class="portofolio-container">
+            <div class="portofolio-box">
+                <img src="poza robot.jpg" alt="">
+                <div class="portofolio-layer">
+                    <h4>Web Design</h4>
+                    <p>A modern, responsive web design concept built with a focus on clean UI/UX. Created prototypes in Figma and implemented a sleek, user-friendly interface with attention to detail and color balance.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portofolio-box">
+                <img src="poza robot.jpg" alt="">
+                <div class="portofolio-layer">
+                    <h4>AI Tading Bot</h4>
+                    <p>I developed an intelligent trading bot that analyzes crypto markets in real time using automated strategies (e.g., Double Moving Average). It connects to the Binance API and sends alerts via Telegram for fast, informed decisions.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
+            <div class="portofolio-box">
+                <img src="web developer.webp" alt="">
+                <div class="portofolio-layer">
+                    <h4>Web Developer</h4>
+                    <p>A complete front-end project built with HTML, CSS, and JavaScript. The website is SEO-optimized, mobile-friendly, and structured for performance and scalability.</p>
+                    <a href="#"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+       </section>
+
+       <section class="contact" id="contact">
+        <h2  class="heading">Contact <span>Me!</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Adress">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Massage" class="btn">
+        </form>
+       </section>
+
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2025 by Mircea | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
